@@ -63,15 +63,15 @@ pip install .
 Script must have access to USB device to function properly.
 It would be wise not to run this as root.
 
-It's now possible to add udev rule by running:
+Run following to add udev rule :
 ``` 
 cm-rgb-cli add-udev-rule
 ```
 
-It may be required to reload udev for changes to take effect.
+It may be required to reload udev for changes to take effect.  
 Now you should be able to run ``cm-rgb-cli`` without sudo.
 
 
 ## 4. Usage
 
-See wiki page for tips on how to use the cli & monitor.
+See wiki page for tips on how to use the cli & monitor. (TODO)
