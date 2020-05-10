@@ -1,5 +1,5 @@
 ## 1. Prerequisites
-### USB Cable
+### 1.1. USB Cable
 Make sure you have connected USB cable to your cooler.  
 **Do NOT connect RGB Header** cable or the cooler will go bananas.  
 Mixing those two together is not supported by cm-rgb and probably by the cooler itself.
@@ -13,7 +13,7 @@ You should get something like this:
 Bus 003 Device 003: ID 2516:0051 Cooler Master Co., Ltd.
 ```
 
-### Dependencies
+### 1.2. Dependencies
 We need to install dependencies for ``cython-hidapi``(https://github.com/trezor/cython-hidapi)
 before we proceed to install cm-rgb.
 
