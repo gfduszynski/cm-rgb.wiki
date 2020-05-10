@@ -1,4 +1,4 @@
-## Prerequisites
+## 1. Prerequisites
 ### USB Cable
 Make sure you have connected USB cable to your cooler.  
 **Do NOT connect RGB Header** cable or the cooler will go bananas.  
@@ -38,7 +38,8 @@ If you have any problems regarding hidapi installation check [cython-hidapi](htt
 If you still have a problem please create an issue :)
 
 
-## Installation
+
+## 2. Installation
 
 ##### Installing from PIP
 
@@ -55,6 +56,21 @@ cd cm-rgb
 pip install .
 ```
 
-## Usage
+
+
+## 3. Configuration
+Script must have access to USB device to function properly.
+It would be wise not to run this as root.
+
+It's now possible to add udev rule by running:
+``` 
+cm-rgb-cli add-udev-rule
+```
+
+It may be required to reload udev for changes to take effect.
+Now you should be able to run ``cm-rgb-cli`` without sudo.
+
+
+## 4. Usage
 
 See wiki page for tips on how to use the cli & monitor.
