@@ -40,15 +40,16 @@ If you still have a problem please create an issue :)
 
 
 ## 2. Installation
+Stick with the pip if you don't have a good reason to install from git.
 
-##### Installing from PIP
+##### A. Installing from PIP
 
 This is pretty straight forward.
 ```
 pip install cm-rgb
 ```
 
-##### Installing from Git
+##### B. Installing from Git
 
 ```
 git clone https://github.com/gfduszynski/cm-rgb.git
